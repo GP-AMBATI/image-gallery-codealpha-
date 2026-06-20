@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumina — Image Gallery | CodeAlpha</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo"><em>Lu</em><span>mina</span></div>
+  <div class="header-sub">Visual Curation</div>
+</header>
+
+<div class="stats">
+  <div class="stat">
+    <span id="countDisplay">12</span>
+    <span>Photos</span>
+  </div>
+  <div class="stat">
+    <span>5</span>
+    <span>Categories</span>
+  </div>
+</div>
+
+<div class="filter-bar">
+  <button class="filter-btn active" data-cat="all">All</button>
+  <button class="filter-btn" data-cat="nature">Nature</button>
+  <button class="filter-btn" data-cat="architecture">Architecture</button>
+  <button class="filter-btn" data-cat="abstract">Abstract</button>
+  <button class="filter-btn" data-cat="people">People</button>
+  <button class="filter-btn" data-cat="travel">Travel</button>
+</div>
+
+<div class="gallery" id="gallery">
+
+  <div class="gallery-item" data-cat="nature" data-title="Forest Light" data-subtitle="Nature">
+    <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=600&q=80" alt="Forest Light" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Nature</span>
+      <h3>Forest Light</h3>
+      <p>Morning mist</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="architecture" data-title="Glass Tower" data-subtitle="Architecture">
+    <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=600&q=80" alt="Glass Tower" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Architecture</span>
+      <h3>Glass Tower</h3>
+      <p>Urban geometry</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="abstract" data-title="Neon Drift" data-subtitle="Abstract">
+    <img src="https://images.unsplash.com/photo-1550859492-d5da9d8e45f3?w=600&q=80" alt="Neon Drift" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Abstract</span>
+      <h3>Neon Drift</h3>
+      <p>Light & colour</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="people" data-title="Golden Hour" data-subtitle="People">
+    <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=600&q=80" alt="Golden Hour" loading="lazy">
+    <div class="overlay">
+      <span class="tag">People</span>
+      <h3>Golden Hour</h3>
+      <p>Portrait series</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="travel" data-title="Desert Dunes" data-subtitle="Travel">
+    <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=600&q=80" alt="Desert Dunes" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Travel</span>
+      <h3>Desert Dunes</h3>
+      <p>Sahara, Morocco</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="nature" data-title="Ocean Breath" data-subtitle="Nature">
+    <img src="https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=80" alt="Ocean Breath" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Nature</span>
+      <h3>Ocean Breath</h3>
+      <p>Atlantic coast</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="architecture" data-title="Spiral Stair" data-subtitle="Architecture">
+    <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=600&q=80" alt="Spiral Stair" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Architecture</span>
+      <h3>Spiral Stair</h3>
+      <p>Interior design</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="abstract" data-title="Liquid Chrome" data-subtitle="Abstract">
+    <img src="https://images.unsplash.com/photo-1563089145-599997674d42?w=600&q=80" alt="Liquid Chrome" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Abstract</span>
+      <h3>Liquid Chrome</h3>
+      <p>Fluid art</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="travel" data-title="Kyoto Dawn" data-subtitle="Travel">
+    <img src="https://images.unsplash.com/photo-1528360983277-13d401cdc186?w=600&q=80" alt="Kyoto Dawn" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Travel</span>
+      <h3>Kyoto Dawn</h3>
+      <p>Japan, sunrise</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="nature" data-title="Aurora Sky" data-subtitle="Nature">
+    <img src="https://images.unsplash.com/photo-1531366936337-7c912a4589a7?w=600&q=80" alt="Aurora Sky" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Nature</span>
+      <h3>Aurora Sky</h3>
+      <p>Iceland, winter</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="people" data-title="City Walker" data-subtitle="People">
+    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="City Walker" loading="lazy">
+    <div class="overlay">
+      <span class="tag">People</span>
+      <h3>City Walker</h3>
+      <p>Street life</p>
+    </div>
+  </div>
+
+  <div class="gallery-item" data-cat="abstract" data-title="Deep Purple" data-subtitle="Abstract">
+    <img src="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?w=600&q=80" alt="Deep Purple" loading="lazy">
+    <div class="overlay">
+      <span class="tag">Abstract</span>
+      <h3>Deep Purple</h3>
+      <p>Colour study</p>
+    </div>
+  </div>
+
+</div>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox">
+  <div class="lb-backdrop"></div>
+  <div class="lb-container">
+    <button class="lb-close" id="lbClose">&#10005;</button>
+    <div class="lb-img-wrap">
+      <img id="lbImg" src="" alt="">
+    </div>
+    <div class="lb-info">
+      <h2 id="lbTitle"></h2>
+      <p id="lbSub"></p>
+    </div>
+    <div class="lb-controls">
+      <button class="lb-btn" id="lbPrev">&#8592;</button>
+      <span class="lb-counter" id="lbCounter">1 / 12</span>
+      <button class="lb-btn" id="lbNext">&#8594;</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
